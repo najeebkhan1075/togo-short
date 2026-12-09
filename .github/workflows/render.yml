@@ -1,0 +1,126 @@
+name: Render Togo the Sled Dog (2K)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: "0", end: "93", range: "0-93" }
+          - { name: "01", start: "94", end: "187", range: "94-187" }
+          - { name: "02", start: "188", end: "281", range: "188-281" }
+          - { name: "03", start: "282", end: "375", range: "282-375" }
+          - { name: "04", start: "376", end: "469", range: "376-469" }
+          - { name: "05", start: "470", end: "563", range: "470-563" }
+          - { name: "06", start: "564", end: "657", range: "564-657" }
+          - { name: "07", start: "658", end: "751", range: "658-751" }
+          - { name: "08", start: "752", end: "845", range: "752-845" }
+          - { name: "09", start: "846", end: "939", range: "846-939" }
+          - { name: "10", start: "940", end: "1033", range: "940-1033" }
+          - { name: "11", start: "1034", end: "1127", range: "1034-1127" }
+          - { name: "12", start: "1128", end: "1221", range: "1128-1221" }
+          - { name: "13", start: "1222", end: "1315", range: "1222-1315" }
+          - { name: "14", start: "1316", end: "1409", range: "1316-1409" }
+          - { name: "15", start: "1410", end: "1503", range: "1410-1503" }
+          - { name: "16", start: "1504", end: "1597", range: "1504-1597" }
+          - { name: "17", start: "1598", end: "1691", range: "1598-1691" }
+          - { name: "18", start: "1692", end: "1785", range: "1692-1785" }
+          - { name: "19", start: "1786", end: "1877", range: "1786-1877" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.range }} (env mode)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          # image2 demuxer: -framerate 30 BEFORE -i, frames are %05d.jpeg
+          COUNT=$((END - START + 1))
+          ffmpeg -y -v error -framerate 30 -start_number "$START" -i out/frames/%05d.jpeg -frames:v "$COUNT" -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$COUNT"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k togo-video.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 togo-video.mp4
+          python3 remotion/scripts/short_qa.py togo-video.mp4 out/togo/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: togo-final
+          path: togo-video.mp4
+          retention-days: 7
+      - name: Publish Release v1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0 togo-video.mp4 --title "Togo the Sled Dog (2K)" --notes "1878 frames, 1440x2560, 30fps" || gh release upload v1.0 togo-video.mp4 --clobber
