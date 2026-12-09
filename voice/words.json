@@ -1,0 +1,1087 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.077
+ },
+ {
+  "word": "twelve-year-old",
+  "start": 0.117,
+  "end": 0.737
+ },
+ {
+  "word": "sled",
+  "start": 0.777,
+  "end": 0.971
+ },
+ {
+  "word": "dog",
+  "start": 1.011,
+  "end": 1.166
+ },
+ {
+  "word": "ran",
+  "start": 1.206,
+  "end": 1.361
+ },
+ {
+  "word": "two",
+  "start": 1.401,
+  "end": 1.556
+ },
+ {
+  "word": "hundred",
+  "start": 1.596,
+  "end": 1.906
+ },
+ {
+  "word": "and",
+  "start": 1.946,
+  "end": 2.101
+ },
+ {
+  "word": "sixty-one",
+  "start": 2.141,
+  "end": 2.529
+ },
+ {
+  "word": "miles,",
+  "start": 2.569,
+  "end": 2.84
+ },
+ {
+  "word": "then",
+  "start": 2.88,
+  "end": 3.074
+ },
+ {
+  "word": "another",
+  "start": 3.114,
+  "end": 3.424
+ },
+ {
+  "word": "dog",
+  "start": 3.464,
+  "end": 3.619
+ },
+ {
+  "word": "got",
+  "start": 3.659,
+  "end": 3.814
+ },
+ {
+  "word": "the",
+  "start": 3.854,
+  "end": 4.009
+ },
+ {
+  "word": "statue.",
+  "start": 4.049,
+  "end": 4.358
+ },
+ {
+  "word": "In",
+  "start": 4.358,
+  "end": 4.495
+ },
+ {
+  "word": "January",
+  "start": 4.535,
+  "end": 4.9
+ },
+ {
+  "word": "nineteen",
+  "start": 4.94,
+  "end": 5.35
+ },
+ {
+  "word": "twenty-five,",
+  "start": 5.39,
+  "end": 5.982
+ },
+ {
+  "word": "diphtheria",
+  "start": 6.022,
+  "end": 6.524
+ },
+ {
+  "word": "threatened",
+  "start": 6.564,
+  "end": 7.065
+ },
+ {
+  "word": "Nome,",
+  "start": 7.105,
+  "end": 7.378
+ },
+ {
+  "word": "and",
+  "start": 7.418,
+  "end": 7.601
+ },
+ {
+  "word": "the",
+  "start": 7.641,
+  "end": 7.823
+ },
+ {
+  "word": "town",
+  "start": 7.863,
+  "end": 8.091
+ },
+ {
+  "word": "desperately",
+  "start": 8.131,
+  "end": 8.678
+ },
+ {
+  "word": "needed",
+  "start": 8.718,
+  "end": 9.037
+ },
+ {
+  "word": "antitoxin",
+  "start": 9.077,
+  "end": 9.532
+ },
+ {
+  "word": "serum.",
+  "start": 9.572,
+  "end": 9.891
+ },
+ {
+  "word": "The",
+  "start": 9.891,
+  "end": 10.062
+ },
+ {
+  "word": "medicine",
+  "start": 10.102,
+  "end": 10.486
+ },
+ {
+  "word": "began",
+  "start": 10.526,
+  "end": 10.782
+ },
+ {
+  "word": "six",
+  "start": 10.822,
+  "end": 10.993
+ },
+ {
+  "word": "hundred",
+  "start": 11.033,
+  "end": 11.374
+ },
+ {
+  "word": "and",
+  "start": 11.414,
+  "end": 11.585
+ },
+ {
+  "word": "seventy-four",
+  "start": 11.625,
+  "end": 12.18
+ },
+ {
+  "word": "miles",
+  "start": 12.22,
+  "end": 12.476
+ },
+ {
+  "word": "away,",
+  "start": 12.516,
+  "end": 12.772
+ },
+ {
+  "word": "in",
+  "start": 12.812,
+  "end": 12.94
+ },
+ {
+  "word": "Nenana.",
+  "start": 12.98,
+  "end": 13.321
+ },
+ {
+  "word": "So",
+  "start": 13.321,
+  "end": 13.451
+ },
+ {
+  "word": "twenty",
+  "start": 13.491,
+  "end": 13.793
+ },
+ {
+  "word": "mushers",
+  "start": 13.833,
+  "end": 14.179
+ },
+ {
+  "word": "and",
+  "start": 14.219,
+  "end": 14.391
+ },
+ {
+  "word": "about",
+  "start": 14.431,
+  "end": 14.69
+ },
+ {
+  "word": "one",
+  "start": 14.73,
+  "end": 14.903
+ },
+ {
+  "word": "hundred",
+  "start": 14.943,
+  "end": 15.289
+ },
+ {
+  "word": "and",
+  "start": 15.329,
+  "end": 15.501
+ },
+ {
+  "word": "fifty",
+  "start": 15.541,
+  "end": 15.801
+ },
+ {
+  "word": "dogs",
+  "start": 15.841,
+  "end": 16.056
+ },
+ {
+  "word": "relayed",
+  "start": 16.096,
+  "end": 16.442
+ },
+ {
+  "word": "it,",
+  "start": 16.482,
+  "end": 16.655
+ },
+ {
+  "word": "team",
+  "start": 16.695,
+  "end": 16.911
+ },
+ {
+  "word": "by",
+  "start": 16.951,
+  "end": 17.08
+ },
+ {
+  "word": "team.",
+  "start": 17.12,
+  "end": 17.379
+ },
+ {
+  "word": "Leonhard",
+  "start": 17.379,
+  "end": 17.793
+ },
+ {
+  "word": "Seppala",
+  "start": 17.833,
+  "end": 18.201
+ },
+ {
+  "word": "trusted",
+  "start": 18.241,
+  "end": 18.609
+ },
+ {
+  "word": "his",
+  "start": 18.649,
+  "end": 18.833
+ },
+ {
+  "word": "lead",
+  "start": 18.873,
+  "end": 19.103
+ },
+ {
+  "word": "dog,",
+  "start": 19.143,
+  "end": 19.373
+ },
+ {
+  "word": "Togo,",
+  "start": 19.413,
+  "end": 19.689
+ },
+ {
+  "word": "with",
+  "start": 19.729,
+  "end": 19.959
+ },
+ {
+  "word": "the",
+  "start": 19.999,
+  "end": 20.183
+ },
+ {
+  "word": "longest",
+  "start": 20.223,
+  "end": 20.591
+ },
+ {
+  "word": "and",
+  "start": 20.631,
+  "end": 20.815
+ },
+ {
+  "word": "most",
+  "start": 20.855,
+  "end": 21.085
+ },
+ {
+  "word": "dangerous",
+  "start": 21.125,
+  "end": 21.585
+ },
+ {
+  "word": "leg",
+  "start": 21.625,
+  "end": 21.809
+ },
+ {
+  "word": "of",
+  "start": 21.849,
+  "end": 21.987
+ },
+ {
+  "word": "all.",
+  "start": 22.027,
+  "end": 22.257
+ },
+ {
+  "word": "Togo",
+  "start": 22.257,
+  "end": 22.493
+ },
+ {
+  "word": "was",
+  "start": 22.533,
+  "end": 22.723
+ },
+ {
+  "word": "already",
+  "start": 22.763,
+  "end": 23.141
+ },
+ {
+  "word": "twelve,",
+  "start": 23.181,
+  "end": 23.56
+ },
+ {
+  "word": "a",
+  "start": 23.6,
+  "end": 23.695
+ },
+ {
+  "word": "trail",
+  "start": 23.735,
+  "end": 24.019
+ },
+ {
+  "word": "veteran.",
+  "start": 24.059,
+  "end": 24.485
+ },
+ {
+  "word": "Their",
+  "start": 24.485,
+  "end": 24.739
+ },
+ {
+  "word": "route",
+  "start": 24.779,
+  "end": 25.033
+ },
+ {
+  "word": "crossed",
+  "start": 25.073,
+  "end": 25.412
+ },
+ {
+  "word": "Norton",
+  "start": 25.452,
+  "end": 25.748
+ },
+ {
+  "word": "Sound,",
+  "start": 25.788,
+  "end": 26.085
+ },
+ {
+  "word": "twenty",
+  "start": 26.125,
+  "end": 26.421
+ },
+ {
+  "word": "exposed",
+  "start": 26.461,
+  "end": 26.8
+ },
+ {
+  "word": "miles",
+  "start": 26.84,
+  "end": 27.094
+ },
+ {
+  "word": "over",
+  "start": 27.134,
+  "end": 27.346
+ },
+ {
+  "word": "sea",
+  "start": 27.386,
+  "end": 27.556
+ },
+ {
+  "word": "ice,",
+  "start": 27.596,
+  "end": 27.807
+ },
+ {
+  "word": "at",
+  "start": 27.847,
+  "end": 27.974
+ },
+ {
+  "word": "about",
+  "start": 28.014,
+  "end": 28.269
+ },
+ {
+  "word": "minus",
+  "start": 28.309,
+  "end": 28.563
+ },
+ {
+  "word": "thirty",
+  "start": 28.603,
+  "end": 28.899
+ },
+ {
+  "word": "degrees",
+  "start": 28.939,
+  "end": 29.278
+ },
+ {
+  "word": "Fahrenheit.",
+  "start": 29.318,
+  "end": 29.826
+ },
+ {
+  "word": "One",
+  "start": 29.826,
+  "end": 29.97
+ },
+ {
+  "word": "wrong",
+  "start": 30.01,
+  "end": 30.225
+ },
+ {
+  "word": "turn",
+  "start": 30.265,
+  "end": 30.445
+ },
+ {
+  "word": "there,",
+  "start": 30.485,
+  "end": 30.736
+ },
+ {
+  "word": "and",
+  "start": 30.776,
+  "end": 30.92
+ },
+ {
+  "word": "the",
+  "start": 30.96,
+  "end": 31.103
+ },
+ {
+  "word": "team",
+  "start": 31.143,
+  "end": 31.323
+ },
+ {
+  "word": "and",
+  "start": 31.363,
+  "end": 31.506
+ },
+ {
+  "word": "Nome's",
+  "start": 31.546,
+  "end": 31.797
+ },
+ {
+  "word": "medicine",
+  "start": 31.837,
+  "end": 32.161
+ },
+ {
+  "word": "could",
+  "start": 32.201,
+  "end": 32.416
+ },
+ {
+  "word": "vanish",
+  "start": 32.456,
+  "end": 32.707
+ },
+ {
+  "word": "into",
+  "start": 32.747,
+  "end": 32.927
+ },
+ {
+  "word": "the",
+  "start": 32.967,
+  "end": 33.11
+ },
+ {
+  "word": "dark.",
+  "start": 33.15,
+  "end": 33.365
+ },
+ {
+  "word": "Luckily,",
+  "start": 33.365,
+  "end": 33.756
+ },
+ {
+  "word": "Togo",
+  "start": 33.796,
+  "end": 34.014
+ },
+ {
+  "word": "found",
+  "start": 34.054,
+  "end": 34.314
+ },
+ {
+  "word": "the",
+  "start": 34.354,
+  "end": 34.528
+ },
+ {
+  "word": "way",
+  "start": 34.568,
+  "end": 34.742
+ },
+ {
+  "word": "across.",
+  "start": 34.782,
+  "end": 35.129
+ },
+ {
+  "word": "Unluckily,",
+  "start": 35.129,
+  "end": 35.613
+ },
+ {
+  "word": "the",
+  "start": 35.653,
+  "end": 35.829
+ },
+ {
+  "word": "cameras",
+  "start": 35.869,
+  "end": 36.221
+ },
+ {
+  "word": "were",
+  "start": 36.261,
+  "end": 36.482
+ },
+ {
+  "word": "waiting",
+  "start": 36.522,
+  "end": 36.874
+ },
+ {
+  "word": "for",
+  "start": 36.914,
+  "end": 37.09
+ },
+ {
+  "word": "a",
+  "start": 37.13,
+  "end": 37.218
+ },
+ {
+  "word": "different",
+  "start": 37.258,
+  "end": 37.698
+ },
+ {
+  "word": "dog.",
+  "start": 37.738,
+  "end": 37.958
+ },
+ {
+  "word": "It",
+  "start": 37.958,
+  "end": 38.085
+ },
+ {
+  "word": "was",
+  "start": 38.125,
+  "end": 38.294
+ },
+ {
+  "word": "like",
+  "start": 38.334,
+  "end": 38.546
+ },
+ {
+  "word": "a",
+  "start": 38.586,
+  "end": 38.671
+ },
+ {
+  "word": "relay",
+  "start": 38.711,
+  "end": 38.965
+ },
+ {
+  "word": "race",
+  "start": 39.005,
+  "end": 39.217
+ },
+ {
+  "word": "where",
+  "start": 39.257,
+  "end": 39.511
+ },
+ {
+  "word": "the",
+  "start": 39.551,
+  "end": 39.72
+ },
+ {
+  "word": "baton",
+  "start": 39.76,
+  "end": 40.014
+ },
+ {
+  "word": "was",
+  "start": 40.054,
+  "end": 40.224
+ },
+ {
+  "word": "medicine,",
+  "start": 40.264,
+  "end": 40.687
+ },
+ {
+  "word": "and",
+  "start": 40.727,
+  "end": 40.897
+ },
+ {
+  "word": "the",
+  "start": 40.937,
+  "end": 41.106
+ },
+ {
+  "word": "runners",
+  "start": 41.146,
+  "end": 41.485
+ },
+ {
+  "word": "had",
+  "start": 41.525,
+  "end": 41.694
+ },
+ {
+  "word": "paws.",
+  "start": 41.734,
+  "end": 41.989
+ },
+ {
+  "word": "Balto",
+  "start": 41.989,
+  "end": 42.231
+ },
+ {
+  "word": "led",
+  "start": 42.271,
+  "end": 42.433
+ },
+ {
+  "word": "the",
+  "start": 42.473,
+  "end": 42.635
+ },
+ {
+  "word": "final",
+  "start": 42.675,
+  "end": 42.917
+ },
+ {
+  "word": "fifty-five",
+  "start": 42.957,
+  "end": 43.402
+ },
+ {
+  "word": "miles",
+  "start": 43.442,
+  "end": 43.685
+ },
+ {
+  "word": "into",
+  "start": 43.725,
+  "end": 43.927
+ },
+ {
+  "word": "Nome,",
+  "start": 43.967,
+  "end": 44.21
+ },
+ {
+  "word": "completing",
+  "start": 44.25,
+  "end": 44.695
+ },
+ {
+  "word": "the",
+  "start": 44.735,
+  "end": 44.896
+ },
+ {
+  "word": "journey",
+  "start": 44.936,
+  "end": 45.26
+ },
+ {
+  "word": "in",
+  "start": 45.3,
+  "end": 45.421
+ },
+ {
+  "word": "five",
+  "start": 45.461,
+  "end": 45.663
+ },
+ {
+  "word": "and",
+  "start": 45.703,
+  "end": 45.865
+ },
+ {
+  "word": "a",
+  "start": 45.905,
+  "end": 45.986
+ },
+ {
+  "word": "half",
+  "start": 46.026,
+  "end": 46.228
+ },
+ {
+  "word": "days.",
+  "start": 46.268,
+  "end": 46.511
+ },
+ {
+  "word": "The",
+  "start": 46.511,
+  "end": 46.674
+ },
+ {
+  "word": "serum",
+  "start": 46.714,
+  "end": 46.959
+ },
+ {
+  "word": "arrived,",
+  "start": 46.999,
+  "end": 47.367
+ },
+ {
+  "word": "and",
+  "start": 47.407,
+  "end": 47.57
+ },
+ {
+  "word": "Balto",
+  "start": 47.61,
+  "end": 47.856
+ },
+ {
+  "word": "became",
+  "start": 47.896,
+  "end": 48.181
+ },
+ {
+  "word": "the",
+  "start": 48.221,
+  "end": 48.385
+ },
+ {
+  "word": "hero,",
+  "start": 48.425,
+  "end": 48.67
+ },
+ {
+  "word": "with",
+  "start": 48.71,
+  "end": 48.914
+ },
+ {
+  "word": "a",
+  "start": 48.954,
+  "end": 49.036
+ },
+ {
+  "word": "statue",
+  "start": 49.076,
+  "end": 49.362
+ },
+ {
+  "word": "in",
+  "start": 49.402,
+  "end": 49.524
+ },
+ {
+  "word": "New",
+  "start": 49.564,
+  "end": 49.728
+ },
+ {
+  "word": "York's",
+  "start": 49.768,
+  "end": 50.054
+ },
+ {
+  "word": "Central",
+  "start": 50.094,
+  "end": 50.42
+ },
+ {
+  "word": "Park.",
+  "start": 50.46,
+  "end": 50.706
+ },
+ {
+  "word": "Togo,",
+  "start": 50.706,
+  "end": 50.972
+ },
+ {
+  "word": "who",
+  "start": 51.012,
+  "end": 51.19
+ },
+ {
+  "word": "had",
+  "start": 51.23,
+  "end": 51.407
+ },
+ {
+  "word": "run",
+  "start": 51.447,
+  "end": 51.625
+ },
+ {
+  "word": "farthest,",
+  "start": 51.665,
+  "end": 52.109
+ },
+ {
+  "word": "waited",
+  "start": 52.149,
+  "end": 52.46
+ },
+ {
+  "word": "seventy-six",
+  "start": 52.5,
+  "end": 53.033
+ },
+ {
+  "word": "more",
+  "start": 53.073,
+  "end": 53.295
+ },
+ {
+  "word": "years",
+  "start": 53.335,
+  "end": 53.602
+ },
+ {
+  "word": "for",
+  "start": 53.642,
+  "end": 53.819
+ },
+ {
+  "word": "his",
+  "start": 53.859,
+  "end": 54.037
+ },
+ {
+  "word": "own.",
+  "start": 54.077,
+  "end": 54.299
+ },
+ {
+  "word": "In",
+  "start": 54.299,
+  "end": 54.417
+ },
+ {
+  "word": "two",
+  "start": 54.457,
+  "end": 54.615
+ },
+ {
+  "word": "thousand",
+  "start": 54.655,
+  "end": 55.01
+ },
+ {
+  "word": "and",
+  "start": 55.05,
+  "end": 55.207
+ },
+ {
+  "word": "one,",
+  "start": 55.247,
+  "end": 55.444
+ },
+ {
+  "word": "New",
+  "start": 55.484,
+  "end": 55.642
+ },
+ {
+  "word": "York",
+  "start": 55.682,
+  "end": 55.879
+ },
+ {
+  "word": "finally",
+  "start": 55.919,
+  "end": 56.234
+ },
+ {
+  "word": "honoured",
+  "start": 56.274,
+  "end": 56.628
+ },
+ {
+  "word": "him",
+  "start": 56.668,
+  "end": 56.826
+ },
+ {
+  "word": "with",
+  "start": 56.866,
+  "end": 57.063
+ },
+ {
+  "word": "a",
+  "start": 57.103,
+  "end": 57.182
+ },
+ {
+  "word": "statue",
+  "start": 57.222,
+  "end": 57.498
+ },
+ {
+  "word": "in",
+  "start": 57.538,
+  "end": 57.656
+ },
+ {
+  "word": "Seward",
+  "start": 57.696,
+  "end": 57.972
+ },
+ {
+  "word": "Park.",
+  "start": 58.012,
+  "end": 58.248
+ },
+ {
+  "word": "The",
+  "start": 58.248,
+  "end": 58.451
+ },
+ {
+  "word": "old",
+  "start": 58.491,
+  "end": 58.694
+ },
+ {
+  "word": "dog",
+  "start": 58.734,
+  "end": 58.937
+ },
+ {
+  "word": "had",
+  "start": 58.977,
+  "end": 59.18
+ },
+ {
+  "word": "done",
+  "start": 59.22,
+  "end": 59.474
+ },
+ {
+  "word": "the",
+  "start": 59.514,
+  "end": 59.717
+ },
+ {
+  "word": "hardest",
+  "start": 59.757,
+  "end": 60.163
+ },
+ {
+  "word": "miles.",
+  "start": 60.203,
+  "end": 60.558
+ },
+ {
+  "word": "At",
+  "start": 60.558,
+  "end": 60.736
+ },
+ {
+  "word": "last,",
+  "start": 60.776,
+  "end": 61.131
+ },
+ {
+  "word": "the",
+  "start": 61.171,
+  "end": 61.408
+ },
+ {
+  "word": "statue",
+  "start": 61.448,
+  "end": 61.863
+ },
+ {
+  "word": "caught",
+  "start": 61.903,
+  "end": 62.318
+ },
+ {
+  "word": "up.",
+  "start": 62.358,
+  "end": 62.595
+ }
+]

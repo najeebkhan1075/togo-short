@@ -1,0 +1,126 @@
+{
+ "full_duration": 62.594583,
+ "sentence_sum_raw": 67.900166,
+ "scale": 0.9218620025170483,
+ "sentences": [
+  {
+   "sentence": "A twelve-year-old sled dog ran two hundred and sixty-one miles, then another dog got the statue.",
+   "start": 0.0,
+   "end": 4.358,
+   "duration": 4.358,
+   "words": 16
+  },
+  {
+   "sentence": "In January nineteen twenty-five, diphtheria threatened Nome, and the town desperately needed antitoxin serum.",
+   "start": 4.358,
+   "end": 9.891,
+   "duration": 5.533,
+   "words": 14
+  },
+  {
+   "sentence": "The medicine began six hundred and seventy-four miles away, in Nenana.",
+   "start": 9.891,
+   "end": 13.321,
+   "duration": 3.43,
+   "words": 11
+  },
+  {
+   "sentence": "So twenty mushers and about one hundred and fifty dogs relayed it, team by team.",
+   "start": 13.321,
+   "end": 17.379,
+   "duration": 4.058,
+   "words": 15
+  },
+  {
+   "sentence": "Leonhard Seppala trusted his lead dog, Togo, with the longest and most dangerous leg of all.",
+   "start": 17.379,
+   "end": 22.257,
+   "duration": 4.877,
+   "words": 16
+  },
+  {
+   "sentence": "Togo was already twelve, a trail veteran.",
+   "start": 22.257,
+   "end": 24.485,
+   "duration": 2.228,
+   "words": 7
+  },
+  {
+   "sentence": "Their route crossed Norton Sound, twenty exposed miles over sea ice, at about minus thirty degrees Fahrenheit.",
+   "start": 24.485,
+   "end": 29.826,
+   "duration": 5.342,
+   "words": 17
+  },
+  {
+   "sentence": "One wrong turn there, and the team and Nome's medicine could vanish into the dark.",
+   "start": 29.826,
+   "end": 33.365,
+   "duration": 3.539,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, Togo found the way across.",
+   "start": 33.365,
+   "end": 35.129,
+   "duration": 1.764,
+   "words": 6
+  },
+  {
+   "sentence": "Unluckily, the cameras were waiting for a different dog.",
+   "start": 35.129,
+   "end": 37.958,
+   "duration": 2.829,
+   "words": 9
+  },
+  {
+   "sentence": "It was like a relay race where the baton was medicine, and the runners had paws.",
+   "start": 37.958,
+   "end": 41.989,
+   "duration": 4.031,
+   "words": 16
+  },
+  {
+   "sentence": "Balto led the final fifty-five miles into Nome, completing the journey in five and a half days.",
+   "start": 41.989,
+   "end": 46.511,
+   "duration": 4.522,
+   "words": 17
+  },
+  {
+   "sentence": "The serum arrived, and Balto became the hero, with a statue in New York's Central Park.",
+   "start": 46.511,
+   "end": 50.706,
+   "duration": 4.195,
+   "words": 16
+  },
+  {
+   "sentence": "Togo, who had run farthest, waited seventy-six more years for his own.",
+   "start": 50.706,
+   "end": 54.299,
+   "duration": 3.594,
+   "words": 12
+  },
+  {
+   "sentence": "In two thousand and one, New York finally honoured him with a statue in Seward Park.",
+   "start": 54.299,
+   "end": 58.248,
+   "duration": 3.949,
+   "words": 16
+  },
+  {
+   "sentence": "The old dog had done the hardest miles.",
+   "start": 58.248,
+   "end": 60.558,
+   "duration": 2.31,
+   "words": 8
+  },
+  {
+   "sentence": "At last, the statue caught up.",
+   "start": 60.558,
+   "end": 62.595,
+   "duration": 2.037,
+   "words": 6
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "duration_s": 62.595,
+ "flash": [
+  131,
+  135
+ ],
+ "fps": 30,
+ "note": "1 hook Togo team charges, statue behind, 2 Nome diphtheria worried town, 3 Nenana serum crate 674 miles, 4 relay team by team crate handover, 5 Seppala trusts Togo longest leg, 6 twelve-year-old veteran close-up, 7 Norton Sound sea-ice crossing thermometer, 8 wrong turn dark golden ice crack, 9 luckily ashore / unluckily cameras Balto, 10 relay baton analogy paws, 11 Balto final miles into Nome, 12 serum arrives / Central Park statue, 13 Togo waited 76 years, 14 Seward Park statue 2001 golden, 15 callback statue caught up golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 131
+  },
+  {
+   "id": 2,
+   "a": 131,
+   "b": 297
+  },
+  {
+   "id": 3,
+   "a": 297,
+   "b": 400
+  },
+  {
+   "id": 4,
+   "a": 400,
+   "b": 521
+  },
+  {
+   "id": 5,
+   "a": 521,
+   "b": 668
+  },
+  {
+   "id": 6,
+   "a": 668,
+   "b": 735
+  },
+  {
+   "id": 7,
+   "a": 735,
+   "b": 895
+  },
+  {
+   "id": 8,
+   "a": 895,
+   "b": 1001
+  },
+  {
+   "id": 9,
+   "a": 1001,
+   "b": 1139
+  },
+  {
+   "id": 10,
+   "a": 1139,
+   "b": 1260
+  },
+  {
+   "id": 11,
+   "a": 1260,
+   "b": 1395
+  },
+  {
+   "id": 12,
+   "a": 1395,
+   "b": 1521
+  },
+  {
+   "id": 13,
+   "a": 1521,
+   "b": 1629
+  },
+  {
+   "id": 14,
+   "a": 1629,
+   "b": 1747
+  },
+  {
+   "id": 15,
+   "a": 1747,
+   "b": 1878
+  }
+ ]
+}
